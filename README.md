@@ -3,12 +3,12 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0221,50:2E0B5C,100:6A0DAD&height=220&section=header&text=Hi%20There,%20I'm%20Alief%20Ikhsan&fontSize=42&fontColor=E6D9FF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20AI%2FML%20Engineer%20%7C%20Full%20Stack%20Developer&descAlignY=58&descAlign=50" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0221,50:2E0B5C,100:6A0DAD&height=220&section=header&text=Hi%20There,%20I'm%20Alief%20Ikhsan&fontSize=42&fontColor=E6D9FF&animation=fadeIn&fontAlignY=38&desc=Frontend%20Developer%20%7C%20Web%20Developer&descAlignY=58&descAlign=50" />
 
 <br/>
 
 <a href="https://github.com/your-username">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=B794F6&center=true&vCenter=true&width=600&lines=Software+Engineer+%7C+AI%2FML+Engineer;Full+Stack+Developer;Building+Scalable+Systems;Open+to+Opportunities" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&pause=1000&color=B794F6&center=true&vCenter=true&width=600&lines=Frontend+Developer;Web+Developer;Crafting+Modern+User+Interfaces;Open+to+Opportunities" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -41,15 +41,15 @@
 
 </div>
 
-I'm a Computer Science undergraduate and **Software Engineer** focused on building scalable, production-grade systems across the full stack. My work sits at the intersection of **AI/ML engineering** and **product-driven full stack development** — I care as much about clean architecture and system design as I do about shipping features that move the needle.
+I'm a Computer Science undergraduate and **Frontend & Web Developer** focused on building clean, responsive, and performant user interfaces. My work centers on turning designs into production-ready web experiences — I care as much about component architecture and UX polish as I do about shipping features that move the needle.
 
-- 🧠 Deep interest in **Machine Learning, Deep Learning, and applied AI systems**
-- 🏗️ Comfortable owning a feature from **database schema to deployed UI**
-- ⚙️ Strong grounding in **data structures, algorithms, and distributed systems**
-- 🚀 Product-engineering mindset — I optimize for user impact, not just working code
-- 📚 Constantly iterating on **clean code, testing discipline, and DevOps practices**
+- 🎨 Deep focus on **responsive design, accessibility, and pixel-perfect UI implementation**
+- 🏗️ Comfortable owning a feature from **component design to deployed page**
+- ⚙️ Strong grounding in **HTML/CSS fundamentals, modern JS frameworks, and web performance**
+- 🚀 Product-engineering mindset — I optimize for user experience, not just working code
+- 📚 Constantly iterating on **clean code, component reusability, and testing discipline**
 
-**🎯 Open To:** Software Engineering Internships/New-Grad Roles · AI/ML Engineering · Full Stack Opportunities · Open Source Collaboration · Research Assistantships
+**🎯 Open To:** Frontend Developer Internships/New-Grad Roles · Web Development Opportunities · Open Source Collaboration · UI/UX-focused Engineering Roles
 
 <br/>
 
@@ -83,16 +83,16 @@ I'm a Computer Science undergraduate and **Software Engineer** focused on buildi
 
 <div align="center">
 
-## 🟣 AI / ML Expertise
+## 🟣 Web Development Expertise
 
 | Domain | Proficiency | Details |
 |:--|:--:|:--|
-| Machine Learning | ⭐⭐⭐⭐☆ | Regression, classification, ensemble methods, model evaluation |
-| Deep Learning | ⭐⭐⭐⭐☆ | CNNs, RNNs/LSTMs, Transformers, PyTorch/TensorFlow |
-| NLP | ⭐⭐⭐☆☆ | Text classification, embeddings, LLM fine-tuning basics |
-| Computer Vision | ⭐⭐⭐☆☆ | Image classification, object detection pipelines |
-| MLOps | ⭐⭐⭐☆☆ | Model serving, experiment tracking, CI/CD for ML |
-| Data Engineering | ⭐⭐⭐☆☆ | ETL pipelines, feature stores, data validation |
+| UI Development | ⭐⭐⭐⭐☆ | Component-driven design, responsive layouts, design-to-code |
+| Modern Frameworks | ⭐⭐⭐⭐☆ | React, Next.js, Vue — hooks, state management, routing |
+| Styling & Design Systems | ⭐⭐⭐⭐☆ | Tailwind CSS, SASS, CSS-in-JS, design tokens |
+| Web Performance | ⭐⭐⭐☆☆ | Lazy loading, code splitting, Lighthouse optimization |
+| Accessibility (a11y) | ⭐⭐⭐☆☆ | Semantic HTML, ARIA, keyboard navigation |
+| API Integration | ⭐⭐⭐☆☆ | REST/GraphQL consumption, auth flows, data fetching |
 
 </div>
 
@@ -309,21 +309,21 @@ Contributed to the development of core backend services and internal tooling wit
 
 ```yaml
 Learning:
-  - Advanced Distributed Systems
-  - Large Language Model fine-tuning
-  - System Design at scale
+  - Advanced React patterns & Next.js App Router
+  - Web performance & Core Web Vitals
+  - Design systems at scale
 
 Building:
-  - AI-powered developer tools
   - Personal portfolio v2
+  - Reusable UI component library
 
 Exploring:
-  - Rust for systems programming
-  - Vector databases & RAG pipelines
+  - Micro-frontends
+  - Animation libraries (Framer Motion, GSAP)
 
 Open To:
-  - Software Engineering roles
-  - AI/ML research collaborations
+  - Frontend Developer roles
+  - Web Development freelance projects
   - Open source contributions
 ```
 
